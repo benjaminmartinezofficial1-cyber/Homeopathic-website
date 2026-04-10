@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimonials | Dr. Naseer Homeopathic Clinic</title>
+  <meta name="description" content="Read real patient stories about their experiences with Dr. Naseer and his homeopathic treatments." />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .page-hero {
+      background: radial-gradient(circle at top right, #e0f2fe 0%, #0F52BA 100%);
+      color: white;
+      padding: 6rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+    .page-hero h1 { color: white; margin-bottom: 1rem; font-size: 3.5rem; }
+    .page-hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto; color: #e0f2fe; }
+    
+    .testimonial-card {
+      background: white;
+      border-radius: var(--radius);
+      padding: 3rem 2rem;
+      box-shadow: var(--shadow);
+      text-align: center;
+      position: relative;
+      border-top: 5px solid var(--color-primary);
+    }
+    .testimonial-card::before {
+      content: '"';
+      font-family: var(--font-heading);
+      font-size: 6rem;
+      color: rgba(15,82,186,0.1);
+      position: absolute;
+      top: -10px;
+      left: 20px;
+    }
+    .patient-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      margin: 0 auto 1.5rem;
+      object-fit: cover;
+      border: 3px solid var(--color-secondary);
+    }
+    .patient-name {
+      color: var(--color-bg-dark);
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      margin-top: 1rem;
+    }
+    .patient-ailment {
+      color: var(--color-secondary);
+      font-size: 0.9rem;
+      margin-top: 0.2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="assets/logo.png" alt="Dr. Naseer Clinic Logo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'40\' height=\'40\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'%230F52BA\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\'><path d=\'M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\'/></svg>'"/>
+        <span>Dr. Naseer Clinic</span>
+      </div>
+      <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Patient Success Stories</h1>
+      <p>Discover how Dr. Naseer has transformed the lives of our patients through the power of natural homeopathic healing.</p>
+    </div>
+  </section>
+
+  <section style="background-color: var(--color-bg);">
+    <div class="container">
+      <div class="grid grid-2">
+        <div class="testimonial-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" class="patient-img" alt="Aisha" />
+          <p style="font-size: 1.1rem; line-height: 1.8; color: #475569; position: relative; z-index: 1;">"I struggled with severe migraines for years. After just a few months of treatment with Dr. Naseer, my migraines have completely stopped. I have my life back. His care and understanding are unparalleled."</p>
+          <h4 class="patient-name">Aisha K.</h4>
+          <p class="patient-ailment">Treated for Chronic Migraines</p>
+        </div>
+        
+        <div class="testimonial-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop" class="patient-img" alt="Omar" />
+          <p style="font-size: 1.1rem; line-height: 1.8; color: #475569; position: relative; z-index: 1;">"Professional, compassionate, and precise. Dr. Naseer cured my son's chronic respiratory allergies safely. I highly recommend him to anyone looking for long-term natural healing."</p>
+          <h4 class="patient-name">Omar M.</h4>
+          <p class="patient-ailment">Treated for Allergies</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop" class="patient-img" alt="Fatima" />
+          <p style="font-size: 1.1rem; line-height: 1.8; color: #475569; position: relative; z-index: 1;">"I had severe adult acne which was destroying my confidence. Traditional medicines were too harsh. Dr. Naseer’s homeopathic remedies completely cleared my skin in 6 months from the inside out."</p>
+          <h4 class="patient-name">Fatima Z.</h4>
+          <p class="patient-ailment">Treated for Dermatological Issues</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop" class="patient-img" alt="Tariq" />
+          <p style="font-size: 1.1rem; line-height: 1.8; color: #475569; position: relative; z-index: 1;">"My joint pains were severe enough to hinder my daily tasks. Thanks to Dr. Naseer's holistic treatment, I am now pain-free and mobile again. His positive energy alone is healing."</p>
+          <h4 class="patient-name">Tariq H.</h4>
+          <p class="patient-ailment">Treated for Arthritis</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to add your story here?</h2>
+      <p>Schedule your personalized consultation today and take the first step towards vibrant health.</p>
+      <a href="contact.html" class="btn">Book a Consultation</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Dr. Naseer Clinic</h3>
+        <p>Premium homeopathic healing center dedicated to restoring your health naturally and effectively.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Our Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="testimonials.html">Success Stories</a></li>
+          <li><a href="#">Health Blog</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Contact Info</h4>
+        <ul>
+          <li>📞 +92 305 4789852</li>
+          <li>📧 info@drnaseerclinic.com</li>
+          <li>📍 Lahore, Pakistan</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Dr. Naseer Homeopathic Clinic. All rights reserved. Designed with precision and care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

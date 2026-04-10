@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services | Dr. Naseer Homeopathic Clinic</title>
+  <meta name="description" content="Explore the range of comprehensive homeopathic services offered by Dr. Naseer, including chronic disease management, pediatric care, and natural wellness." />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .page-hero {
+      background: radial-gradient(circle at top right, #e0f2fe 0%, #0F52BA 100%);
+      color: white;
+      padding: 6rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+    .page-hero h1 { color: white; margin-bottom: 1rem; font-size: 3.5rem; }
+    .page-hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto; color: #e0f2fe; }
+    
+    .service-card {
+      display: flex;
+      flex-direction: column;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: all 0.4s ease;
+      background: white;
+      height: 100%;
+    }
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+    }
+    .service-img {
+      height: 250px;
+      width: 100%;
+      object-fit: cover;
+    }
+    .service-content {
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .service-content h3 { color: var(--color-primary); margin-bottom: 1rem; font-size: 1.5rem; }
+    .service-content p { color: #64748b; margin-bottom: 1.5rem; flex: 1; }
+    .features-list { list-style: none; padding: 0; margin-top: 1rem; }
+    .features-list li { margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px; color: #334155; }
+    .features-list li::before { content: '•'; color: var(--color-secondary); font-weight: bold; font-size: 1.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="assets/logo.png" alt="Dr. Naseer Clinic Logo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'40\' height=\'40\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'%230F52BA\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\'><path d=\'M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\'/></svg>'"/>
+        <span>Dr. Naseer Clinic</span>
+      </div>
+      <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Healing Services</h1>
+      <p>Comprehensive, individualized homeopathic treatments designed to restore your health naturally and safely.</p>
+    </div>
+  </section>
+
+  <section id="services-list" style="background-color: var(--color-bg);">
+    <div class="container">
+      <div class="section-header">
+        <h2>What We Treat</h2>
+        <p>Homeopathy provides a holistic approach to a wide range of ailments.</p>
+      </div>
+      
+      <div class="grid grid-3">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <img src="https://images.pexels.com/photos/40568/medical-appointment-doctor-healthcare-40568.jpeg?auto=compress&cs=tinysrgb&w=800" class="service-img" alt="Chronic Disease Management" />
+          <div class="service-content">
+            <h3>Chronic Disease Care</h3>
+            <p>Expert management of long-term health constraints by addressing the underlying immunological and metabolic imbalances.</p>
+            <ul class="features-list">
+              <li>Asthma & Allergies</li>
+              <li>Arthritis & Joint Pain</li>
+              <li>Digestive Disorders</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <img src="https://images.pexels.com/photos/3762881/pexels-photo-3762881.jpeg?auto=compress&cs=tinysrgb&w=800" class="service-img" alt="Skin Care" />
+          <div class="service-content">
+            <h3>Dermatological Healing</h3>
+            <p>Treating severe and stubborn skin conditions organically from the inside out, ensuring glowing, healthy skin.</p>
+            <ul class="features-list">
+              <li>Eczema & Psoriasis</li>
+              <li>Acne & Scars</li>
+              <li>Hair Fall Treatment</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <img src="https://images.pexels.com/photos/1648377/pexels-photo-1648377.jpeg?auto=compress&cs=tinysrgb&w=800" class="service-img" alt="Pediatric Care" />
+          <div class="service-content">
+            <h3>Pediatric Care</h3>
+            <p>Gentle, sweet-tasting remedies perfect for children. Building a strong immunity foundation for your little ones safely.</p>
+            <ul class="features-list">
+              <li>Recurrent Infections</li>
+              <li>Growth Issues</li>
+              <li>Behavioral Conditions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background-color: white;">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
+            <h2 style="left:0; transform:none;">Our Procedure</h2>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+            <div style="display: flex; gap: 1rem;">
+              <div style="background: var(--color-primary); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">1</div>
+              <div>
+                <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem; font-family: var(--font-primary);">In-Depth Consultation</h4>
+                <p style="color: #64748b;">We spend time understanding your physical, emotional, and psychological state for an accurate diagnosis.</p>
+              </div>
+            </div>
+            <div style="display: flex; gap: 1rem;">
+              <div style="background: var(--color-primary); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">2</div>
+              <div>
+                <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem; font-family: var(--font-primary);">Custom Remedy Formulation</h4>
+                <p style="color: #64748b;">A specific, highly-diluted natural remedy is selected targeting your exact symptoms profile.</p>
+              </div>
+            </div>
+            <div style="display: flex; gap: 1rem;">
+              <div style="background: var(--color-primary); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">3</div>
+              <div>
+                <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem; font-family: var(--font-primary);">Continuous Follow-up</h4>
+                <p style="color: #64748b;">We track your progress closely, making necessary remedy potency adjustments to ensure full recovery.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-img">
+          <img src="https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg?auto=compress&cs=tinysrgb&w=1200" style="border-radius: var(--radius); box-shadow: var(--shadow-hover);" alt="Consultation procedure" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Start Your Healing Journey?</h2>
+      <p>Schedule your personalized consultation today and take the first step towards vibrant health.</p>
+      <a href="contact.html" class="btn">Call Us: +92 305 4789852</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Dr. Naseer Clinic</h3>
+        <p>Premium homeopathic healing center dedicated to restoring your health naturally and effectively.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Our Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="testimonials.html">Success Stories</a></li>
+          <li><a href="#">Health Blog</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Contact Info</h4>
+        <ul>
+          <li>📞 +92 305 4789852</li>
+          <li>📧 info@drnaseerclinic.com</li>
+          <li>📍 Lahore, Pakistan</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Dr. Naseer Homeopathic Clinic. All rights reserved. Designed with precision and care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
